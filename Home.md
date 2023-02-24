@@ -4,16 +4,16 @@ Welcome to the GAIC wiki!
 This is a research project about artificial intelligence. We are making a game that can be played by using AI.
 
 # List of members
-* ### Project Management
+Project Management
 1. **Muhammad Dhanu Alvian**
 2. Herman Try Maulana
 3. Ardiawan Bagus Harisa
 
-* ### Game Design
+Game Design
 1. **Muhammad Aqsol**
 2. Ardiawan Bagus Harisa
 
-* ### Game Mechanic
+Game Mechanic
 1. **Maskumambang Padmanegara**
 2. Michael Surya Adi Prasaja
 3. Dzawil Uqul
@@ -22,7 +22,7 @@ This is a research project about artificial intelligence. We are making a game t
 6. Aliffian Ilham Febriyana
 7. M. Nur Aziz Musyaffa
 
-* ### UI, FX, API
+UI, FX, API
 1. **Dhiki Sujatmiko**
 2. M.Iqbal Ali Sa'idil Muna
 3. Anang Nurani 
