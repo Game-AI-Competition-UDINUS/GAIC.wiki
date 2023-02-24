@@ -32,6 +32,6 @@ UI, FX, API
 7. Setiwan Nugroho 
 
 # List of contents
-* [Project Descriptions](https://)
+* [Project Descriptions](https://github.com/Game-AI-Competition-UDINUS/GAIC/wiki/Project-Descriptions)
 * [Coding Style](https://)
 * [Documents](https://)
