@@ -5,30 +5,30 @@ Our overarching goals are **conciseness**, **readability** and **simplicity**. A
 
 # Table of Contents
 * [Nomenclature](#nomenclature)
-* [Namespaces](#namespaces)
-* [Classes & Interfaces](#classes--interfaces)
-* [Methods](#methods)
-* [Fields](#fields)
-* [Parameters](#parameters--parameters)
-* [Delegates](#delegates--delegates)
-* [Events](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#events--events)
-* [Misc](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#misc)
-* [Declarations](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#declarations)
-* [Access Level Modifiers](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#access-level-modifiers)
-* [Fields & Variables](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#fields--variables)
-* [Classes](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#classes)
-* [Interfaces](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#interfaces)
-* [Spacing](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#spacing)
-* [Indentation](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#indentation)
-* [Line Length](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#line-length)
-* [Vertical Spacing](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#vertical-spacing)
-* [Brace Style](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#brace-style)
-* [Switch Statements](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#switch-statements)
-* [Language](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#language)
-* [Copyright Statement](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#copyright-statement)
-* [Smiley Face](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#smiley-face)
-* [Credit](https://github.com/Lazzlax/VR_ADHD-Detection/wiki/Coding-Style#credits)
-*
+  * [Namespaces](#namespaces)
+  * [Classes & Interfaces](#classes--interfaces)
+  * [Methods](#methods)
+  * [Fields](#fields)
+  * [Properties](#properties)
+  * [Parameters](#parameters)
+  * [Misc](#misc)
+* [Declarations](#declarations)
+  * [Access Level Modifiers](#access-level-modifiers)
+  * [Fields & Variables](#fields--variables)
+  * [Classes](#classes)
+  * [Interfaces](#interfaces)
+* [Spacing](#spacing)
+  * [Indentation](#indentation)
+  * [Line Length](#line-length)
+  * [Vertical Spacing](#vertical-spacing)
+* [Brace Style](#brace-style)
+* [Switch Statements](#switch-statements)
+* [Language](#language)
+* [Copyright Statement](#copyright-statement)
+* [Credit](#credits)
+
+
+
 # Nomenclature
 On the whole, naming should follow C# standards.
 
@@ -158,7 +158,7 @@ All interfaces should be prefaced with the letter I.
 ```
 TilesSelector
 ```
-PREFER:
+**PREFER**:
 ```
 ITilesSelector
 ```
