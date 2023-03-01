@@ -34,4 +34,4 @@ UI, FX, API
 # List of contents
 * [Project Descriptions](https://github.com/Game-AI-Competition-UDINUS/GAIC/wiki/Project-Descriptions)
 * [Coding Style](https://)
-* [Documents](https://)
+* [Other Documents](https://github.com/Game-AI-Competition-UDINUS/GAIC/wiki/Other-Documents)
