@@ -58,7 +58,8 @@ All non-static fields are written **camelCase**. Per Unity convention, this incl
 For example:
 
 ```ruby
-public class MyClass {
+public class MyClass 
+{
     public int publicField;
     int packagePrivate;
     private int _myPrivate;
@@ -88,7 +89,8 @@ public static int TheAnswer = 42;
 All properties are written in **PascalCase**. For example:
 
 ```ruby
-public int PageNumber {
+public int PageNumber 
+{
     get { return pageNumber; }
     set { pageNumber = value; }
 }
@@ -192,16 +194,12 @@ All braces get their own line as it is a C# convention:
 
 **AVOID**:
 ```ruby
-class MyClass
-{
-    void DoSomething()
-    {
-        if (someTest)
-        {
+class MyClass{
+    void DoSomething(){
+        if (someTest){
           // ...
         }
-        else
-        {
+        else{
           // ...
         }
     }
@@ -209,11 +207,16 @@ class MyClass
 ```
 **PREFER**:
 ```ruby
-class MyClass {
-    void DoSomething() {
-        if (someTest) {
+class MyClass 
+{
+    void DoSomething() 
+    {
+        if (someTest) 
+        {
           // ...
-        } else {
+        } 
+        else 
+        {
           // ...
         }
     }
@@ -230,11 +233,13 @@ if (someTest) doSomethingElse();
 ```
 **PREFER**:
 ```ruby
-if (someTest) {
+if (someTest) 
+{
     DoSomething();
 }  
 
-if (someTest){
+if (someTest)
+{
     DoSomethingElse();
 }
 ```
@@ -256,7 +261,8 @@ switch (variable) {
 ```
 **PREFER**:
 ```ruby
-switch (variable) {
+switch (variable) 
+{
     case 1:
         break;
     case 2:
